@@ -85,7 +85,7 @@ You are given the freedom to choose how you recreate this.
 - You do not need to find exact matches for the fonts, icons or logos as **we expect you to utilise Apple's own library of icons, SF SYMBOLS**
 - You do not need to aim for perfection. Please only complete as much of this exercise as you wish focusing on demonstrating the breadth of your mobile knowledge. There is no requirement for perfection or pixel-precise matching.
 
-The sample data shown in the image is provided both in the `data.json` file in `JSON` format.
+The sample data shown in the image is provided both in the `FreeroomsAssessment/Resources` folder.
 
 ## Marking Guidelines
 
@@ -127,7 +127,7 @@ This task is used to assess your understanding of **SwiftUI**, UI layout, and Ap
 
 #### Data usage
 
-- Sample data from `data.json` should be used sensibly.
+- Sample data from `BuildingData.json` should be used sensibly.
 - Separating data models from views is encouraged, but not required.
 
 #### Component reuse
